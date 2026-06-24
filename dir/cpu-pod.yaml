@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cpu-pod
+  namespace: default
+spec:
+  containers:
+  - name: cpu-pod
+    image: nginx
+    resources:
+      requests:
+        cpu: "15"
